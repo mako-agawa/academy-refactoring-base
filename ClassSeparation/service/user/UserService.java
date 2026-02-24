@@ -1,16 +1,3 @@
-/*
- * ⚠️ 注意: アカデミー生に配布する際は、このコメントブロックをします
- *
- * 適切なファイル構造の例
- * ClassSeparation/
- * └── service/
- *     └── user/
- *         ├── UserRegistrationService.java (登録処理)
- *         ├── UserAuthenticationService.java (認証処理)
- *         ├── UserQueryService.java (検索・取得処理)
- *         └── UserStatusService.java (状態変更処理)
- */
-
 // 問3.以下のクラスを適切に分割してください。
 public class UserService {
 
