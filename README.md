@@ -22,14 +22,19 @@
 ④自分のリポジトリをクローン：  
 - git clone https://github.com/【自分のユーザー名】/【リポジトリ名】.git
 
-⑤課題に取り組む
+⑤mainブランチから作業ブランチをきる
+```
+git switch -c <ブランチ名>
+```
 
-⑥変更をコミット＆プッシュ：  
+⑥課題に取り組む
+
+⑦変更をコミット＆プッシュ：  
 - git add .  
 - git commit -m "【任意の内容】"  
-- git push origin main  
+- git push origin <ブランチ名>
 
-⑦Pull Request（PR）を作成する
+⑧mainブランチ向けのPull Request（PR）を作成する
 
 ## Pull Request（PR）の記載事項
 PRを作成する際は、以下の内容を記載してください。
