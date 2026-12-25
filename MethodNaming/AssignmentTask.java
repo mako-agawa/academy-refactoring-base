@@ -11,8 +11,8 @@ public class AssignmentTask {
   /*
    * パターン2
    */
-  public void getUserMessageAndPrintItToTheConsoleWithHelloPrefixAndUserName(User user) {
-    System.out.println("Hello, " + user.getName());
+  public void getUserMessageAndPrintItToTheConsoleWithHelloPrefixAndUserName(String name) {
+    System.out.println("Hello, " + name);
   }
 
   /*
